@@ -1,0 +1,1 @@
+calculate_average() in average.py crashes with ZeroDivisionError on empty list. Add a guard that returns 0.0 for empty input. Run test_average.py to verify.
